@@ -43,6 +43,10 @@ Before starting graduate study, I completed my B.S. at SNU with summa cum laude 
 - Self-improving agents
 - Physical AI
 
+## Publications
+
+{% include publications.liquid papers=site.data.cv.cv.sections.Publications %}
+
 ## Recent Highlights
 
 - Built an ARC-AGI solver with LoRA fine-tuning, augmentation, and test-time scaling that ranked 1st out of 35 teams on the hidden evaluation in a deep learning course project.

@@ -1,0 +1,46 @@
+<div class="paper-list">
+  {% for paper in include.papers %}
+    <article>
+      <div class="paper-venue">
+        {{ paper.journal | escape }}
+        <time>{{ paper.date }}</time>
+      </div>
+      <div>
+        <h3>
+          <a href="{{ paper.url }}">{{ paper.title | escape }}</a>
+        </h3>
+        {% assign names = '' | split: ',' %}
+        {% for author in paper.authors %}
+          {% assign name = author | escape %}
+          {% if author == site.data.cv.cv.name %}
+            {% assign name = name | prepend: '<strong>' | append: '</strong>' %}
+          {% endif %}
+          {% assign names = names | push: name %}
+        {% endfor %}
+        <div class="paper-authors">
+          {% if names.size > 6 and include.full != true %}
+            <details>
+              <summary>
+                <span class="short-list">{{ names | slice: 0, 6 | join: ', ' }}</span>
+                <span class="more">+{{ names.size | minus: 6 }} more authors</span>
+                <span class="less">Show fewer authors</span>
+              </summary>
+              {{ names | join: ', ' }}
+            </details>
+          {% else %}
+            {{ names | join: ', ' }}
+          {% endif %}
+        </div>
+        {% unless include.full %}
+          <p>{{ paper.summary | escape }}</p>
+        {% endunless %}
+        <div class="paper-links">
+          <a href="{{ paper.url }}">{{ paper.source }}</a>
+          {% if paper.code -%}
+            <a href="{{ paper.code }}">Code &amp; data</a>
+          {%- endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>

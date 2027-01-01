@@ -37,6 +37,46 @@ cv:
           - "Overall GPA: 3.93/4.3 (~4.13/4.5), summa cum laude"
           - 2022-2024 compulsory military service in the R.O.K. Air Force
 
+    Publications:
+      - title: "BlueMage: Tracing Learning Dynamics of Web-Scale Text-to-Image Flow Models"
+        authors: [Giyeong Oh, Jeonghun Park, Junghun Park, Yuhan Bae, Sohun Kim, Youngjae Yu]
+        journal: ICLR
+        date: "2027"
+        url: https://openreview.net/forum?id=ixV0cP8et2
+        source: OpenReview
+        summary: BlueMage traces when text-to-image models learn to pair attributes with objects, such as “red” with “bus.”
+
+      - title: "Anchored by an Afterthought: Cross-Modal Numerical Anchoring in VLMs"
+        authors: [Taehyeon Park, Jeonghun Park, Youngjae Yu]
+        journal: Findings of EMNLP
+        date: "2026"
+        url: https://aclanthology.org/2026.findings-emnlp.1999/
+        source: ACL Anthology
+        summary: A digit in an unrelated image can pull a vision-language model’s numerical answer toward that digit.
+
+      - title: "K-BrowseComp: A Web Browsing Agent Benchmark Grounded in Korean Contexts"
+        authors:
+          - Nahyun Lee
+          - Dongkeun Yoon
+          - Guijin Son
+          - Geewook Kim
+          - Dayoon Ko
+          - Jeonghun Park
+          - Haneul Yoo
+          - Jaewon Cho
+          - Junghun Park
+          - Changyoon Lee
+          - Kyochul Jang
+          - Jaeyeon Kim
+          - Eunsu Kim
+          - Seungone Kim
+        journal: Findings of EMNLP
+        date: "2026"
+        url: https://aclanthology.org/2026.findings-emnlp.943/
+        source: ACL Anthology
+        code: https://github.com/prometheus-eval/K-BrowseComp
+        summary: K-BrowseComp tests web agents on 400 questions grounded in Korean contexts, including 300 verified by native speakers.
+
     Experience:
       - company: Human-Centered Computer System Lab, Seoul National University
         position: Research Intern
